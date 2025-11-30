@@ -1,0 +1,10 @@
+example/
+src/
+node_modules/
+*.config.*
+tsconfig*.json
+.gitignore
+README.md
+.vscode/
+.idea/
+

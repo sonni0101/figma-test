@@ -1,0 +1,135 @@
+// Switch Component Styles
+.switch {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  padding: 2px;
+  position: relative;
+  border-radius: 12px;
+  transition: all 0.2s ease;
+
+  // Size variants
+  &--sm {
+    height: 20px;
+    width: 36px;
+  }
+
+  &--md {
+    height: 24px;
+    width: 44px;
+  }
+
+  // Theme variants - Dark
+  &--dark {
+    &.switch--unpressed {
+      background-color: #f5f5f5; // neutral-100
+
+      &.switch--hover {
+        background-color: #e9eaeb; // gray-200
+      }
+
+      &.switch--focus {
+        background-color: #fafafa; // neutral-50
+        box-shadow: 0px 0px 0px 4px #f4ebff;
+      }
+
+      &.switch--disabled {
+        background-color: #f5f5f5; // neutral-100
+      }
+    }
+
+    &.switch--pressed {
+      background-color: #7f56d9; // brand-600
+
+      &.switch--focus {
+        box-shadow: 0px 0px 0px 4px #f4ebff;
+      }
+
+      &.switch--disabled {
+        background-color: #f5f5f5; // neutral-100
+      }
+    }
+  }
+
+  // Theme variants - Light
+  &--light {
+    &.switch--unpressed {
+      background-color: #f9f5ff; // brand-50
+
+      &.switch--hover {
+        background-color: #f4ebff; // brand-100
+      }
+
+      &.switch--focus {
+        box-shadow: 0px 0px 0px 4px #f4ebff;
+      }
+
+      &.switch--disabled {
+        background-color: #f5f5f5; // neutral-100
+      }
+    }
+
+    &.switch--pressed {
+      background-color: #e9d7fe; // brand-200
+
+      &.switch--focus {
+        box-shadow: 0px 0px 0px 4px #f4ebff;
+      }
+
+      &.switch--disabled {
+        background-color: #f5f5f5; // neutral-100
+      }
+    }
+  }
+
+  // Button positioning
+  &--pressed {
+    justify-content: flex-end;
+  }
+
+  &--unpressed {
+    justify-content: flex-start;
+  }
+}
+
+.switch__button {
+  position: relative;
+  flex-shrink: 0;
+
+  .switch--sm & {
+    width: 16px;
+    height: 16px;
+  }
+
+  .switch--md & {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+.switch__button-inner {
+  position: absolute;
+
+  .switch--sm & {
+    top: -12.5%;
+    right: -18.75%;
+    bottom: -25%;
+    left: -18.75%;
+  }
+
+  .switch--md & {
+    top: -10%;
+    right: -15%;
+    bottom: -20%;
+    left: -15%;
+  }
+}
+
+.switch__icon {
+  display: block;
+  max-width: none;
+  width: 100%;
+  height: 100%;
+}
+
